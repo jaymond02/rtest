@@ -20,10 +20,21 @@ reverse_vector <- function(v) {
   v[length(v):1]
 }
 
+# Task 4: Fibonacci Sequence
+fibonacci <- function(n) {
+  nums <- numeric(n)
+  nums[1:2] <- c(1, 1)
+  for(i in 3:n) {
+    nums[i] <- nums[i - 1] + nums[i - 2]
+  }
+  return(nums)
+}
+
 
 # Testing calls
 sum_of_squares(5)
 count_vowels("R programming")
 reverse_vector(c(1, 2, 3, 4))
+fibonacci(7)
 
 
